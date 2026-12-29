@@ -1,0 +1,7 @@
+kind,name
+MANAGED,sales.bronze.orders
+EXTERNAL,sales.bronze.clicks
+VOLUME,sales.bronze.landing
+MANAGED,sales.gold.revenue_daily
+VIEW,sales.gold.revenue_by_region
+FUNCTION,sales.gold.to_inr
